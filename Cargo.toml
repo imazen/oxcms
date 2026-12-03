@@ -23,7 +23,7 @@ argyll-sys = { path = "crates/argyll-sys" }
 
 # Color science
 palette = "0.7.7"
-colorutils-rs = "0.7.6"
+colorutils-rs = "0.8.0"
 
 # Serialization
 serde = { version = "1.0.229", features = ["derive"] }
